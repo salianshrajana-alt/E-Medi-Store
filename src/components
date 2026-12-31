@@ -1,0 +1,8 @@
+components folder contains these files:
+- AuthModal.tsx – Login and authentication interface.
+- CartDrawer.tsx – Shopping cart.
+- MedicineVisual.tsx – Medicine-related visuals.
+- ProductModal.tsx – Product details.
+- PrescriptionsView.tsx – Prescription-related interface.
+- OrdersView.tsx – Order information.
+- AdminDashboard.tsx – Admin dashboard.
